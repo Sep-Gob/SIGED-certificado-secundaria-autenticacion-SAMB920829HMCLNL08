@@ -1,0 +1,2 @@
+# SIGED-certificado-secundaria-autenticacion-SAMB920829HMCLNL08
+SAMB920829HMCLNL08
